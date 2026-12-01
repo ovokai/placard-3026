@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae",
+  "phase": "dev",
+  "bundle_sha256": "b3a3ad4c1de8fb94b7e21caf34fd5977e29a5844dbebdef2f5a4c1318a9ee0f2",
+  "dataset_sha256": null,
+  "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v26.13.1",
+  "scorer_version": "scorer@4e30ec5fea11a680ff1fc5d0b8beba22530273036163a8622acf417e17e30461 program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "80433b810abb179910832a64bf25b0a4870c7bdc4ed49cdae41438f317c30d19",
+      "size": 80425
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "16cb5389f2326fa104c9258c0ecd6185b3f706cce5b23ca845c4bba123f075a1",
+      "size": 47477263
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "733724fad80d5811e4291b83c9522fb2da59439ec6df145a6253151885899233",
+      "size": 27690
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "8df15a6859fbf5e2d43bf8b16001dbe6d48ee462cc0f50cb86ceae02b2d81f35",
+      "size": 21827
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "c254f03ac2c756355ec0350236c289d44a379a3eadd08e8761d3c24e75c08c7c",
+      "size": 21827
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "94dbfcbf6f34d95e012b6a7c951252aae3a6d45e81e5d09a0c472e6c088d7275",
+      "size": 3397583
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "71394ea39a70f683ce7dedfbf02a7a950db2f81a804550bc442a6e622ea94b8e",
+      "size": 85
+    }
+  ]
+}
